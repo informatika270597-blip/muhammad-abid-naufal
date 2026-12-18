@@ -1,0 +1,37 @@
+RUMAH KUE — WEBSITE DEMO SIAP VS CODE
+
+CARA MENJALANKAN
+1. Ekstrak ZIP ini.
+2. Buka folder Rumah-Kue-Demo di Visual Studio Code.
+3. Jika belum ada, pasang ekstensi Live Server.
+4. Klik kanan index.html → Open with Live Server.
+5. Website akan terbuka di browser.
+
+HALAMAN UTAMA
+- index.html: Beranda
+- produk.html: Katalog produk
+- detail.html: Detail produk
+- checkout.html: Keranjang dan checkout simulasi
+- admin-dashboard.html: Dashboard admin
+- rumah-kue-tv.html: Video Rumah Kue TV
+- games.html: Mini Games
+
+CATATAN DEMO
+- Data tersimpan di browser/perangkat yang digunakan (localStorage/IndexedDB).
+- Data tidak otomatis tersinkronisasi ke perangkat lain.
+- Checkout, pembayaran, dan pelacakan adalah simulasi, bukan transaksi/pengiriman sungguhan.
+- Tanya AI memakai jawaban otomatis berbasis aturan lokal, bukan model AI generatif.
+- PIN admin di sisi frontend hanya untuk demonstrasi, bukan keamanan untuk website publik.
+- Jangan memasukkan data pribadi atau pembayaran sungguhan.
+
+FITUR YANG DIPERTAHANKAN
+Katalog 5 produk, detail produk, keranjang, voucher, review, wishlist, checkout,
+riwayat, lacak pesanan simulasi, dashboard admin, Mini Games, Rumah Kue TV,
+dan Tanya AI berbasis aturan.
+
+Harga katalog:
+Cookies Rp42.000
+Nastar Rp45.000
+Kastengel Rp48.000
+Putri Salju Rp47.000
+Kue Kacang Rp40.000
